@@ -1,73 +1,65 @@
 <!-- Banner Image -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=250&section=header&text=Welcome%20to%20My%20Profile!&fontSize=50&fontAlignY=38&desc=Md%20Shamim%20|%20Full-Stack%20Engineer&descAlignY=62&descSize=25" alt="Profile Banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=230&section=header&text=Md.%20Shamim&fontSize=50&fontAlignY=38&desc=Full-Stack%20Developer%20|%20Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Node.js%20%C2%B7%20PostgreSQL&descAlignY=64&descSize=18" alt="Profile Banner" width="100%" />
 
-<!-- Animated Banner -->
+<!-- Animated Greeting -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=2780E3&center=true&vCenter=true&width=800&lines=Hi+There!+I'm+Md+Shamim" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2780E3&center=true&vCenter=true&width=800&lines=Hi+there!+I'm+Md.+Shamim;Full-Stack+Developer+(Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL)" alt="Typing SVG" />
 </div>
 
-<h3 align="center">AI-Driven Full-Stack Software Engineer</h3>
+<h3 align="center">Final-Year CSE Student (DIU, Expected 2027) · Full-Stack Software Engineer</h3>
 
 <br/>
 
 ---
 
-## 👨‍💻 More About Me
+## 👨‍💻 About Me
 
-I am a passionate **Full-Stack Web Developer** 🌐 and a Computer Science (CSE) student at Daffodil International University (DIU) 🎓. I specialize in building scalable web applications and am currently expanding my expertise into AI-driven software engineering and cloud infrastructure 🤖.
+I am a **Final-year CSE student (FYDP in progress, Expected Graduation: 2027)** at **Daffodil International University (DIU)** and a **Full-Stack Developer** specializing in **TypeScript, Next.js, React, Node.js, Express.js, and PostgreSQL (Prisma ORM)**. I focus on building clean, modular, role-based web applications with strong authentication, runtime validation, and automated testing.
 
-> 🎯 **Career Goal:** Actively seeking **high-paying remote software development roles** where I can build world-class products and contribute to global teams.
+> 🎯 **Current Goal:** Seeking **Software Engineer Intern** or **Junior Full-Stack Developer** roles where I can contribute to production codebases, learn through code reviews, and ship reliable software.
 
-* 🔭 **Currently working on:** Advanced full-stack platforms utilizing Next.js, TypeScript, and Prisma ORM.
-* 🌱 **Currently learning:** Docker containerization, AWS cloud deployment, and AI integration (LangChain, RAG) for future-ready applications.
-* ⚡ **Core Arsenal:** MERN Stack, PostgreSQL, C/C++, Java, and Data Structures & Algorithms.
-* 🤝 **Community:** Active volunteer at DIU and member of Prothom Alo Bondhushova.
-* 📫 **Reach me at:** [mdshamim.mern@gmail.com](mailto:mdshamim.mern@gmail.com)
-* 📝 **Resume:** [Checkout my resume](https://drive.google.com/file/d/11aKUiJUpmDT-M9jMpkauCEzBLgwul_EU/view?usp=sharing)
+* 🔭 **Currently working on:** My Final Year Design Project (FYDP) auditing dialectal Bangla ASR errors and agrochemical dosage safety in Python, while refining production testing across my full-stack apps.
+* 🌱 **Currently sharpening:** Data Structures & Algorithms (LeetCode), Raw SQL optimization, and automated API/E2E testing.
+* ⚡ **Core Stack:** TypeScript, Next.js (App Router), React, Node.js, Express.js, PostgreSQL, Prisma ORM, MongoDB, Python.
+* 🤝 **Community:** Volunteer at Daffodil International University (DIU) and Member of Prothom Alo Bondhushova.
+* 📫 **Email:** [mdshamim.mern@gmail.com](mailto:mdshamim.mern@gmail.com)
+* 📝 **Resume:** [View My Updated Resume](https://drive.google.com/file/d/1yDGyr9-qrCHcJWjO6ta9KdtaS4TbTWE3/view?usp=sharing)
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack & Tools
 
 <div align="left">
-  <!-- Primary Tech Stack Icons -->
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,prisma,docker,aws,nginx,git,vscode,idea,postman,vercel" alt="Shamim's Skills" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java,c,html,css,react,nextjs,tailwind,nodejs,express,postgres,prisma,mongodb,git,linux,postman,vscode,vercel" alt="Md Shamim Tech Stack" />
 </div>
 
 <br/>
 
 <div align="left">
-  <!-- Advanced Libraries & Tools Badges -->
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="Shadcn UI" />
+  <img src="https://img.shields.io/badge/Zustand-764ABC?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
   <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
   <img src="https://img.shields.io/badge/Zod-3068B7?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
-  <img src="https://img.shields.io/badge/Zustand-764ABC?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
-  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Beekeeper_Studio-FFE70B?style=flat-square&logo=sqlite&logoColor=black" alt="Beekeeper Studio" />
-  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS Studio" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
 </div>
 
 ---
 
 ## 🚀 My Top Projects
 
-* 🛒 **[ECOMMERCE-APP](https://github.com/mdshamim-mern/ECOMMERCE-APP)**  
-  ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=Prisma)  
-  A modern full-stack e-commerce platform built with MERN & Next.js.
+* 🏪 **[BizMind AI](https://github.com/mdshamim-mern/bizmind-ai)** — *Bilingual Retail OS & Demand Forecasting Platform* ([Live Site](https://bizmind-ai-orcin.vercel.app))  
+  [https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white] [https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white] [https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black]  
+  Production-hardened multi-tenant retail platform featuring scrypt auth, server-enforced OWNER signup, rate-limited Staff PIN login, scoped admin privacy controls (PII masking, Break-Glass view, SHA-256 audit log), DemandIQ CSV/API forecasting, and automated 403 tenant-isolation tests.
 
-* 🏢 **[rentnest-backend](https://github.com/mdshamim-mern/rentnest-backend)**  
-  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql)  
-  Robust scalable backend architecture for a property rental application.
+* 🏠 **[RentNest](https://github.com/mdshamim-mern/rentnest-frontend)** — *Property Rental Management Marketplace* ([Live Site](https://rentnest-frontend-re44.vercel.app/) | [Backend Repo](https://github.com/mdshamim-mern/rentnest-backend))  
+  [https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white] [https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white] [https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white]  
+  Modular 3-role rental marketplace (Tenant, Landlord, Admin) with JWT/RBAC guards, Zod runtime validation, multi-criteria property discovery, admin analytics dashboard, and Stripe Checkout (test mode).
 
-* 🏠 **[rentnest-frontend](https://github.com/mdshamim-mern/rentnest-frontend)**  
-  ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript) ![Tailwind](https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss)  
-  A modern, responsive rental property marketplace frontend with AI search and Stripe integration.
-
-* 🎟️ **[Football-Ticket-Booking-System](https://github.com/mdshamim-mern/Football-Ticket-Booking-System)**  
-  ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![Tailwind](https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss)  
-  A responsive ticket booking system for football matches.
+* 📦 **[Dropzo](https://github.com/mdshamim-mern/courier-frontend)** — *Courier & Parcel Management Platform* ([Live Site](https://courier-frontend-sigma.vercel.app/) | [Backend Repo](https://github.com/mdshamim-mern/courier-logistics-backend))  
+  [https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white] [https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white] [https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white]  
+  Full-stack parcel logistics platform with 4-stage delivery lifecycle tracking, automated weight- and zone-based fee estimation, 3 role-based portals (Sender, Rider, Admin) using HTTP-only JWT cookies, and TanStack Query caching.
 
 ---
 
@@ -75,8 +67,7 @@ I am a passionate **Full-Stack Web Developer** 🌐 and a Computer Science (CSE)
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=mdshamim-mern&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <br/>
-  <br/>
+  <br/><br/>
   <img src="https://streak-stats.demolab.com?user=mdshamim-mern&theme=radium&hide_border=true" alt="GitHub Streak" />
 </div>
 <br/>
@@ -88,6 +79,6 @@ I am a passionate **Full-Stack Web Developer** 🌐 and a Computer Science (CSE)
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-shamim471)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/share/1HJb2Cwxvt/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:mdshamim.mern@gmail.com)
+[[https://img.shields.io/badge/Portfolio-0f294a?style=for-the-badge&logo=vercel&logoColor=white]](https://portfolio-chi-sand-es1wd3qnnb.vercel.app/)
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/md-shamim471)
+[[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:mdshamim.mern@gmail.com)
