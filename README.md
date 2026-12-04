@@ -49,17 +49,41 @@ I am a **Final-year CSE student (FYDP in progress, Expected Graduation: 2027)** 
 
 ## 🚀 My Top Projects
 
-* 🏪 **[BizMind AI](https://github.com/mdshamim-mern/bizmind-ai)** — *Bilingual Retail OS & Demand Forecasting Platform* ([Live Site](https://bizmind-ai-orcin.vercel.app))  
-  [https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white] [https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white] [https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black]  
-  Production-hardened multi-tenant retail platform featuring scrypt auth, server-enforced OWNER signup, rate-limited Staff PIN login, scoped admin privacy controls (PII masking, Break-Glass view, SHA-256 audit log), DemandIQ CSV/API forecasting, and automated 403 tenant-isolation tests.
+### 🏪 [BizMind AI](https://github.com/mdshamim-mern/bizmind-ai) — *Bilingual Retail OS & Demand Forecasting Platform*
+<p>
+  <a href="https://bizmind-ai-orcin.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0f294a?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+</p>
+Production-hardened multi-tenant retail platform featuring scrypt auth, server-enforced OWNER signup, rate-limited Staff PIN login, scoped admin privacy controls (PII masking, Break-Glass view, SHA-256 audit log), DemandIQ CSV/API forecasting, and automated 403 tenant-isolation tests.
 
-* 🏠 **[RentNest](https://github.com/mdshamim-mern/rentnest-frontend)** — *Property Rental Management Marketplace* ([Live Site](https://rentnest-frontend-re44.vercel.app/) | [Backend Repo](https://github.com/mdshamim-mern/rentnest-backend))  
-  [https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white] [https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white] [https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white]  
-  Modular 3-role rental marketplace (Tenant, Landlord, Admin) with JWT/RBAC guards, Zod runtime validation, multi-criteria property discovery, admin analytics dashboard, and Stripe Checkout (test mode).
+---
 
-* 📦 **[Dropzo](https://github.com/mdshamim-mern/courier-frontend)** — *Courier & Parcel Management Platform* ([Live Site](https://courier-frontend-sigma.vercel.app/) | [Backend Repo](https://github.com/mdshamim-mern/courier-logistics-backend))  
-  [https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white] [https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white] [https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white]  
-  Full-stack parcel logistics platform with 4-stage delivery lifecycle tracking, automated weight- and zone-based fee estimation, 3 role-based portals (Sender, Rider, Admin) using HTTP-only JWT cookies, and TanStack Query caching.
+### 🏠 [RentNest](https://github.com/mdshamim-mern/rentnest-frontend) — *Property Rental Management Marketplace*
+<p>
+  <a href="https://rentnest-frontend-re44.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0f294a?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://github.com/mdshamim-mern/rentnest-backend"><img src="https://img.shields.io/badge/Backend_Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Backend Repo" /></a>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+</p>
+Modular 3-role rental marketplace (Tenant, Landlord, Admin) with JWT/RBAC guards, Zod runtime validation, multi-criteria property discovery, admin analytics dashboard, and Stripe Checkout (test mode).
+
+---
+
+### 📦 [Dropzo](https://github.com/mdshamim-mern/courier-frontend) — *Courier & Parcel Management Platform*
+<p>
+  <a href="https://courier-frontend-sigma.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0f294a?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://github.com/mdshamim-mern/courier-logistics-backend"><img src="https://img.shields.io/badge/Backend_Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Backend Repo" /></a>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+</p>
+Full-stack parcel logistics platform with 4-stage delivery lifecycle tracking, automated weight- and zone-based fee estimation, 3 role-based portals (Sender, Rider, Admin) using HTTP-only JWT cookies, and TanStack Query caching.
 
 ---
 
@@ -79,6 +103,14 @@ I am a **Final-year CSE student (FYDP in progress, Expected Graduation: 2027)** 
 
 ## 🌐 Connect With Me
 
-[[https://img.shields.io/badge/Portfolio-0f294a?style=for-the-badge&logo=vercel&logoColor=white]](https://portfolio-chi-sand-es1wd3qnnb.vercel.app/)
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/md-shamim471)
-[[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:mdshamim.mern@gmail.com)
+<p align="left">
+  <a href="https://portfolio-chi-sand-es1wd3qnnb.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0f294a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/md-shamim471" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mdshamim.mern@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
